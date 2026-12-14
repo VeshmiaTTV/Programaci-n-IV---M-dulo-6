@@ -1,0 +1,13 @@
+services:
+  keydb:
+    image: eqalpha/keydb:latest
+    container_name: biblioteca-keydb
+    command: keydb-server /etc/keydb/keydb.conf --appendonly yes
+    ports:
+      - "6379:6379"
+    volumes:
+      - keydb_data:/data
+    restart: unless-stopped
+
+volumes:
+  keydb_data:

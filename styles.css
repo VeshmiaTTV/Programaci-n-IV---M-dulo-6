@@ -1,0 +1,20 @@
+body {
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+main.container { min-height: calc(100vh - 150px); }
+.navbar-brand { letter-spacing: .2px; }
+.card { border-radius: 14px; }
+.table thead th {
+  color: #596579;
+  font-size: .82rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.empty-state {
+  background: #fff;
+  border: 1px dashed #cbd3df;
+  border-radius: 14px;
+}
+.form-control, .form-select, .btn { border-radius: 8px; }
